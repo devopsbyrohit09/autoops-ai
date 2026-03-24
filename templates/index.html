@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AutoOps AI Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .card {
+            border-radius: 15px;
+            background: #1e293b;
+            color: #e2e8f0;
+            border: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        h1, h4 {
+            color: #ffffff;
+        }
+
+        p {
+            color: #cbd5e1;
+            margin: 5px 0;
+        }
+
+        .btn {
+            border-radius: 10px;
+            font-weight: 500;
+        }
+
+        .status {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .log-box, .analysis-box {
+            min-height: 140px;
+            background: #0b1220;
+            border-radius: 10px;
+            padding: 15px;
+            color: #e2e8f0;
+            white-space: pre-wrap;
+        }
+
+        .footer-note {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container py-4">
+
+    <h1 class="text-center mb-4">🚀 AutoOps AI Dashboard</h1>
+
+    <!-- Status -->
+    <div class="card p-3 mb-4">
+        <h4>System Status</h4>
+        <p id="status" class="status text-success">🟢 Healthy</p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="text-center mb-4">
+        <button class="btn btn-primary m-2" onclick="getLogs()">Get Logs</button>
+        <button class="btn btn-secondary m-2" onclick="getLatestExternalLogs()">Get Dummy App Logs</button>
+        <button class="btn btn-warning m-2" onclick="simulateCrash()">Simulate Crash</button>
+        <button class="btn btn-info m-2" onclick="analyzeLogs()">Analyze with AI</button>
+        <button class="btn btn-success m-2" onclick="fixSystem()">Auto Fix</button>
+        <button class="btn btn-dark m-2" onclick="getLatestAnalysis()">Latest Analysis</button>
+    </div>
+
+    <!-- Alerts -->
+    <div id="alertBox"></div>
+
+    <!-- Logs -->
+    <div class="card p-3 mb-4">
+        <h4>📜 Logs</h4>
+        <div id="logs" class="log-box">Click a button to load logs...</div>
+    </div>
+
+    <!-- Analysis -->
+    <div class="card p-3 mb-4">
+        <h4>🤖 AI Analysis</h4>
+        <div id="analysis" class="analysis-box">No analysis yet.</div>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-center footer-note">
+        AutoOps AI – AI-powered self-healing DevOps platform
+    </div>
+
+</div>
+
+<script>
+let currentLogs = [];
+
+// Show alert
+function showAlert(message, type) {
+    document.getElementById("alertBox").innerHTML =
+        `<div class="alert alert-${type} mt-3">${message}</div>`;
+}
+
+// Render logs
+function renderLogs() {
+    if (!currentLogs || currentLogs.length === 0) {
+        document.getElementById("logs").innerHTML = "No logs available.";
+        return;
+    }
+
+    document.getElementById("logs").innerHTML =
+        currentLogs.map(log => `<p>${log}</p>`).join("");
+
+    checkStatus();
+}
+
+// Check status from logs
+function checkStatus() {
+    let hasError = currentLogs.some(log =>
+        log.includes("ERROR") || log.includes("CRITICAL")
+    );
+
+    let hasWarning = currentLogs.some(log =>
+        log.includes("WARNING")
+    );
+
+    if (hasError) {
+        document.getElementById("status").innerHTML = "🔴 Failed";
+        document.getElementById("status").className = "status text-danger";
+        showAlert("⚠️ Critical issue detected in logs.", "danger");
+    } else if (hasWarning) {
+        document.getElementById("status").innerHTML = "🟡 Warning";
+        document.getElementById("status").className = "status text-warning";
+        showAlert("⚠️ Warning detected in system logs.", "warning");
+    } else {
+        document.getElementById("status").innerHTML = "🟢 Healthy";
+        document.getElementById("status").className = "status text-success";
+        document.getElementById("alertBox").innerHTML = "";
+    }
+}
+
+// Get internal/default logs
+function getLogs() {
+    fetch('/logs')
+        .then(res => res.json())
+        .then(data => {
+            currentLogs = data.logs || [];
+            renderLogs();
+        })
+        .catch(err => {
+            showAlert("Failed to fetch logs.", "danger");
+            console.error(err);
+        });
+}
+
+// Get latest logs sent from dummy app
+function getLatestExternalLogs() {
+    fetch('/latest-logs')
+        .then(res => res.json())
+        .then(data => {
+            currentLogs = data.logs || [];
+            if (currentLogs.length === 0) {
+                showAlert("No dummy app logs received yet.", "secondary");
+            }
+            renderLogs();
+        })
+        .catch(err => {
+            showAlert("Failed to fetch dummy app logs.", "danger");
+            console.error(err);
+        });
+}
+
+// Analyze current logs
+function analyzeLogs() {
+    if (!currentLogs || currentLogs.length === 0) {
+        showAlert("No logs available to analyze.", "warning");
+        return;
+    }
+
+    fetch('/analyze', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ logs: currentLogs })
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("analysis").innerHTML =
+            `<div style="white-space: pre-wrap;">${data.analysis}</div>`;
+        showAlert("AI analysis completed.", "info");
+    })
+    .catch(err => {
+        showAlert("AI analysis failed.", "danger");
+        console.error(err);
+    });
+}
+
+// Get latest saved analysis
+function getLatestAnalysis() {
+    fetch('/latest-analysis')
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("analysis").innerHTML =
+                `<div style="white-space: pre-wrap;">${data.analysis}</div>`;
+        })
+        .catch(err => {
+            showAlert("Failed to fetch latest analysis.", "danger");
+            console.error(err);
+        });
+}
+
+// Simulate crash
+function simulateCrash() {
+    fetch('/simulate', { method: 'POST' })
+        .then(res => res.json())
+        .then(data => {
+            showAlert("💥 Crash simulated successfully.", "danger");
+            return fetch('/logs');
+        })
+        .then(res => res.json())
+        .then(data => {
+            currentLogs = data.logs || [];
+            renderLogs();
+        })
+        .catch(err => {
+            showAlert("Failed to simulate crash.", "danger");
+            console.error(err);
+        });
+}
+
+// Auto-fix
+function fixSystem() {
+    showAlert("🔧 Auto-fix in progress...", "warning");
+
+    fetch('/fix', { method: 'POST' })
+        .then(res => res.json())
+        .then(data => {
+            showAlert("✅ System recovered successfully.", "success");
+            return fetch('/logs');
+        })
+        .then(res => res.json())
+        .then(data => {
+            currentLogs = data.logs || [];
+            renderLogs();
+        })
+        .catch(err => {
+            showAlert("Auto-fix failed.", "danger");
+            console.error(err);
+        });
+}
+</script>
+</body>
+</html>

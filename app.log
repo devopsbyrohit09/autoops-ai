@@ -1,0 +1,365 @@
+2026-03-22 16:42:48,535 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-22 16:42:48,536 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-22 16:42:48,591 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-22 16:42:53,585 - WARNING -  * Debugger is active!
+2026-03-22 16:42:53,614 - INFO -  * Debugger PIN: 883-288-130
+2026-03-22 16:43:10,061 - INFO - Homepage accessed
+2026-03-22 16:43:10,266 - INFO - 127.0.0.1 - - [22/Mar/2026 16:43:10] "GET / HTTP/1.1" 200 -
+2026-03-22 16:43:10,476 - INFO - 127.0.0.1 - - [22/Mar/2026 16:43:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-22 16:43:44,911 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-22 16:43:47,375 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-22 16:44:00,583 - WARNING -  * Debugger is active!
+2026-03-22 16:44:00,611 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:52:40,860 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.103:5000
+2026-03-23 12:52:40,862 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 12:52:40,921 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 12:52:45,982 - WARNING -  * Debugger is active!
+2026-03-23 12:52:45,997 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:54:35,137 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dem_app.py', reloading
+2026-03-23 12:54:35,489 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 12:54:40,500 - WARNING -  * Debugger is active!
+2026-03-23 12:54:40,509 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:54:49,144 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dummy_app.py', reloading
+2026-03-23 12:54:49,479 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 12:54:54,375 - WARNING -  * Debugger is active!
+2026-03-23 12:54:54,388 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:55:32,438 - INFO - Homepage accessed
+2026-03-23 12:55:33,239 - INFO - 127.0.0.1 - - [23/Mar/2026 12:55:33] "GET / HTTP/1.1" 200 -
+2026-03-23 12:55:33,469 - INFO - 127.0.0.1 - - [23/Mar/2026 12:55:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-23 12:55:38,586 - INFO - Fetching logs
+2026-03-23 12:55:38,618 - INFO - 127.0.0.1 - - [23/Mar/2026 12:55:38] "GET /logs HTTP/1.1" 200 -
+2026-03-23 12:56:12,420 - INFO -  * Detected change in 'C:\\Users\\ACER\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py', reloading
+2026-03-23 12:56:13,386 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 12:56:20,885 - WARNING -  * Debugger is active!
+2026-03-23 12:56:20,912 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:56:39,664 - INFO - Homepage accessed
+2026-03-23 12:56:39,677 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:39] "GET / HTTP/1.1" 200 -
+2026-03-23 12:56:42,289 - INFO - Homepage accessed
+2026-03-23 12:56:42,291 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:42] "GET / HTTP/1.1" 200 -
+2026-03-23 12:56:44,238 - INFO - Fetching logs
+2026-03-23 12:56:44,240 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:44] "GET /logs HTTP/1.1" 200 -
+2026-03-23 12:56:46,124 - ERROR - \U0001f6a8 System crash simulated!
+2026-03-23 12:56:46,126 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:46] "POST /simulate HTTP/1.1" 200 -
+2026-03-23 12:56:51,660 - INFO - Fetching logs
+2026-03-23 12:56:51,661 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:51] "GET /logs HTTP/1.1" 200 -
+2026-03-23 12:56:54,443 - INFO - Analyzing logs: ['ERROR: Database connection timeout', 'ERROR: Service crashed', 'ERROR: CPU usage 99%']
+2026-03-23 12:56:58,878 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-23 12:56:58,883 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-23 12:56:58,885 - INFO - 127.0.0.1 - - [23/Mar/2026 12:56:58] "POST /analyze HTTP/1.1" 200 -
+2026-03-23 12:57:13,656 - INFO - Attempting auto-recovery...
+2026-03-23 12:57:13,656 - INFO - \u2705 System auto-recovered successfully!
+2026-03-23 12:57:13,657 - INFO - 127.0.0.1 - - [23/Mar/2026 12:57:13] "POST /fix HTTP/1.1" 200 -
+2026-03-23 12:57:18,297 - INFO - Fetching logs
+2026-03-23 12:57:18,298 - INFO - 127.0.0.1 - - [23/Mar/2026 12:57:18] "GET /logs HTTP/1.1" 200 -
+2026-03-23 12:57:24,083 - ERROR - \U0001f6a8 System crash simulated!
+2026-03-23 12:57:24,089 - INFO - 127.0.0.1 - - [23/Mar/2026 12:57:24] "POST /simulate HTTP/1.1" 200 -
+2026-03-23 12:57:26,312 - INFO - Fetching logs
+2026-03-23 12:57:26,313 - INFO - 127.0.0.1 - - [23/Mar/2026 12:57:26] "GET /logs HTTP/1.1" 200 -
+2026-03-23 12:57:59,561 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dummy_app.py', reloading
+2026-03-23 12:58:00,174 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 12:58:07,343 - WARNING -  * Debugger is active!
+2026-03-23 12:58:07,370 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 12:59:53,752 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dummy_app.py', reloading
+2026-03-23 12:59:54,130 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 13:00:03,132 - WARNING -  * Debugger is active!
+2026-03-23 13:00:03,170 - INFO -  * Debugger PIN: 883-288-130
+2026-03-23 13:01:18,650 - INFO - Homepage accessed
+2026-03-23 13:01:18,689 - INFO - 127.0.0.1 - - [23/Mar/2026 13:01:18] "GET / HTTP/1.1" 200 -
+2026-03-23 13:01:44,473 - INFO - Fetching logs
+2026-03-23 13:01:44,479 - INFO - 127.0.0.1 - - [23/Mar/2026 13:01:44] "GET /logs HTTP/1.1" 200 -
+2026-03-23 13:01:49,514 - ERROR - \U0001f6a8 System crash simulated!
+2026-03-23 13:01:49,519 - INFO - 127.0.0.1 - - [23/Mar/2026 13:01:49] "POST /simulate HTTP/1.1" 200 -
+2026-03-23 13:02:32,721 - INFO - Fetching logs
+2026-03-23 13:02:32,722 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:32] "GET /logs HTTP/1.1" 200 -
+2026-03-23 13:02:34,689 - INFO - Homepage accessed
+2026-03-23 13:02:34,693 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:34] "GET / HTTP/1.1" 200 -
+2026-03-23 13:02:37,501 - INFO - Fetching logs
+2026-03-23 13:02:37,503 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:37] "GET /logs HTTP/1.1" 200 -
+2026-03-23 13:02:37,965 - INFO - Fetching logs
+2026-03-23 13:02:37,967 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:37] "GET /logs HTTP/1.1" 200 -
+2026-03-23 13:02:51,447 - ERROR - \U0001f6a8 System crash simulated!
+2026-03-23 13:02:51,448 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:51] "POST /simulate HTTP/1.1" 200 -
+2026-03-23 13:02:56,169 - INFO - Analyzing logs: ['ERROR: Service crashed', 'ERROR: Database connection timeout', 'WARNING: Memory leak detected']
+2026-03-23 13:02:58,615 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-23 13:02:58,621 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-23 13:02:58,623 - INFO - 127.0.0.1 - - [23/Mar/2026 13:02:58] "POST /analyze HTTP/1.1" 200 -
+2026-03-23 13:03:11,396 - INFO - Attempting auto-recovery...
+2026-03-23 13:03:11,398 - INFO - \u2705 System auto-recovered successfully!
+2026-03-23 13:03:11,404 - INFO - 127.0.0.1 - - [23/Mar/2026 13:03:11] "POST /fix HTTP/1.1" 200 -
+2026-03-23 13:12:36,693 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dummy_app.py', reloading
+2026-03-23 13:12:37,341 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-23 13:12:39,997 - WARNING -  * Debugger is active!
+2026-03-23 13:12:40,004 - INFO -  * Debugger PIN: 883-288-130
+2026-03-24 23:27:27,945 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2026-03-24 23:27:27,947 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-24 23:27:27,980 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-24 23:27:32,841 - WARNING -  * Debugger is active!
+2026-03-24 23:27:32,856 - INFO -  * Debugger PIN: 126-373-009
+2026-03-24 23:28:00,450 - INFO - Homepage accessed
+2026-03-24 23:28:01,288 - INFO - 127.0.0.1 - - [24/Mar/2026 23:28:01] "GET / HTTP/1.1" 200 -
+2026-03-24 23:28:01,524 - INFO - 127.0.0.1 - - [24/Mar/2026 23:28:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-24 23:29:34,752 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:29:39,667 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:29:39,678 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:29:39,681 - INFO - 127.0.0.1 - - [24/Mar/2026 23:29:39] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:29:46,754 - INFO - Analyzing logs: ['ERROR: Database connection timeout', 'ERROR: Could not connect to PostgreSQL', 'WARNING: Retry limit reached']
+2026-03-24 23:29:47,243 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:29:47,247 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:29:47,249 - INFO - 127.0.0.1 - - [24/Mar/2026 23:29:47] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:29:57,424 - INFO - Analyzing logs: ['WARNING: API response time exceeded threshold', 'WARNING: Response took more than 5 seconds', 'INFO: Performance degradation detected']
+2026-03-24 23:29:57,888 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:29:57,891 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:29:57,893 - INFO - 127.0.0.1 - - [24/Mar/2026 23:29:57] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:30:08,165 - INFO - Analyzing logs: ['WARNING: Memory usage exceeded 90%', 'ERROR: Possible memory leak detected', 'CRITICAL: Container may become unstable']
+2026-03-24 23:30:08,620 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:30:08,622 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:30:08,623 - INFO - 127.0.0.1 - - [24/Mar/2026 23:30:08] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:30:39,770 - INFO - 127.0.0.1 - - [24/Mar/2026 23:30:39] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-03-24 23:34:55,122 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-24 23:35:29,531 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2026-03-24 23:35:29,532 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-24 23:35:29,573 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-24 23:35:32,887 - WARNING -  * Debugger is active!
+2026-03-24 23:35:32,898 - INFO -  * Debugger PIN: 126-373-009
+2026-03-24 23:35:38,756 - INFO - Homepage accessed
+2026-03-24 23:35:38,780 - INFO - 127.0.0.1 - - [24/Mar/2026 23:35:38] "GET / HTTP/1.1" 200 -
+2026-03-24 23:35:39,888 - INFO - Homepage accessed
+2026-03-24 23:35:39,892 - INFO - 127.0.0.1 - - [24/Mar/2026 23:35:39] "GET / HTTP/1.1" 200 -
+2026-03-24 23:35:51,957 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:35:54,345 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:35:54,358 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:35:54,360 - INFO - 127.0.0.1 - - [24/Mar/2026 23:35:54] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:36:30,453 - INFO - Analyzing logs: ['ERROR: Database connection timeout', 'ERROR: Could not connect to PostgreSQL', 'WARNING: Retry limit reached']
+2026-03-24 23:36:31,221 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:36:31,223 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:36:31,225 - INFO - 127.0.0.1 - - [24/Mar/2026 23:36:31] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:36:47,643 - INFO - 127.0.0.1 - - [24/Mar/2026 23:36:47] "[33mGET /analyse HTTP/1.1[0m" 404 -
+2026-03-24 23:37:24,264 - INFO - 127.0.0.1 - - [24/Mar/2026 23:37:24] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-03-24 23:39:25,893 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2026-03-24 23:39:25,894 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-24 23:39:25,919 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-24 23:39:29,504 - WARNING -  * Debugger is active!
+2026-03-24 23:39:29,519 - INFO -  * Debugger PIN: 126-373-009
+2026-03-24 23:42:28,321 - INFO - Homepage accessed
+2026-03-24 23:42:28,347 - INFO - 127.0.0.1 - - [24/Mar/2026 23:42:28] "GET / HTTP/1.1" 200 -
+2026-03-24 23:42:45,470 - INFO - 127.0.0.1 - - [24/Mar/2026 23:42:45] "[33mGET /test-analyze HTTP/1.1[0m" 404 -
+2026-03-24 23:46:10,004 - INFO - Fetching logs
+2026-03-24 23:46:10,011 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:10] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:46:11,522 - INFO - Fetching logs
+2026-03-24 23:46:11,525 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:11] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:46:12,282 - INFO - Fetching logs
+2026-03-24 23:46:12,284 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:12] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:46:12,799 - INFO - Fetching logs
+2026-03-24 23:46:12,800 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:12] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:46:13,529 - INFO - Fetching logs
+2026-03-24 23:46:13,530 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:13] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:46:18,031 - ERROR - \U0001f6a8 System crash simulated!
+2026-03-24 23:46:18,042 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:18] "POST /simulate HTTP/1.1" 200 -
+2026-03-24 23:46:20,117 - INFO - Analyzing logs: ['INFO: CPU usage at 40%', 'INFO: Service running normally', 'INFO: Memory usage stable']
+2026-03-24 23:46:23,615 - INFO - Analyzing logs: ['INFO: CPU usage at 40%', 'INFO: Service running normally', 'INFO: Memory usage stable']
+2026-03-24 23:46:23,677 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:46:23,688 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:46:23,689 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:23] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:46:25,118 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-24 23:46:25,121 - ERROR - AI analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************uwA". You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-03-24 23:46:25,121 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:25] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:46:26,336 - INFO - Attempting auto-recovery...
+2026-03-24 23:46:26,337 - INFO - \u2705 System auto-recovered successfully!
+2026-03-24 23:46:26,337 - INFO - 127.0.0.1 - - [24/Mar/2026 23:46:26] "POST /fix HTTP/1.1" 200 -
+2026-03-24 23:54:28,249 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2026-03-24 23:54:28,251 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-24 23:54:28,316 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-24 23:54:31,327 - WARNING -  * Debugger is active!
+2026-03-24 23:54:31,343 - INFO -  * Debugger PIN: 126-373-009
+2026-03-24 23:54:56,626 - INFO - Homepage accessed
+2026-03-24 23:54:56,642 - INFO - 127.0.0.1 - - [24/Mar/2026 23:54:56] "GET / HTTP/1.1" 200 -
+2026-03-24 23:55:00,351 - INFO - Logs requested from dashboard
+2026-03-24 23:55:00,353 - INFO - 127.0.0.1 - - [24/Mar/2026 23:55:00] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:55:23,057 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:55:23,060 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:55:23,062 - INFO - 127.0.0.1 - - [24/Mar/2026 23:55:23] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-24 23:56:27,356 - INFO - Logs requested from dashboard
+2026-03-24 23:56:27,358 - INFO - 127.0.0.1 - - [24/Mar/2026 23:56:27] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:56:33,008 - INFO - 127.0.0.1 - - [24/Mar/2026 23:56:33] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-24 23:56:35,333 - INFO - 127.0.0.1 - - [24/Mar/2026 23:56:35] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-24 23:56:44,930 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:56:44,932 - INFO - 127.0.0.1 - - [24/Mar/2026 23:56:44] "POST /analyze HTTP/1.1" 200 -
+2026-03-24 23:57:04,280 - INFO - Auto-fix triggered
+2026-03-24 23:57:04,281 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:04] "POST /fix HTTP/1.1" 200 -
+2026-03-24 23:57:04,292 - INFO - Logs requested from dashboard
+2026-03-24 23:57:04,292 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:04] "GET /logs HTTP/1.1" 200 -
+2026-03-24 23:57:13,890 - INFO - External logs ingested: ['ERROR: Database connection timeout', 'ERROR: Could not connect to PostgreSQL', 'WARNING: Retry limit reached']
+2026-03-24 23:57:13,892 - INFO - Analyzing logs: ['ERROR: Database connection timeout', 'ERROR: Could not connect to PostgreSQL', 'WARNING: Retry limit reached']
+2026-03-24 23:57:13,894 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:13] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-24 23:57:17,285 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:17,286 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:17,287 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:17] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-24 23:57:19,146 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:19,146 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:19,147 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:19] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-24 23:57:19,915 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:19,916 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-24 23:57:19,917 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:19] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-24 23:57:23,950 - INFO - Logs requested from dashboard
+2026-03-24 23:57:23,956 - INFO - 127.0.0.1 - - [24/Mar/2026 23:57:23] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:02:29,777 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\dummy_app.py', reloading
+2026-03-25 00:02:31,121 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:02:39,632 - WARNING -  * Debugger is active!
+2026-03-25 00:02:39,651 - INFO -  * Debugger PIN: 126-373-009
+2026-03-25 00:02:47,933 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:02:47,940 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:02:47,949 - INFO - 127.0.0.1 - - [25/Mar/2026 00:02:47] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:03:01,512 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:03:01,515 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:03:01,516 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:01] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:03:04,584 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:03:04,585 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:03:04,587 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:04] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:03:09,109 - INFO - Logs requested from dashboard
+2026-03-25 00:03:09,112 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:09] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:09,991 - INFO - Logs requested from dashboard
+2026-03-25 00:03:09,991 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:09] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:13,193 - INFO - Logs requested from dashboard
+2026-03-25 00:03:13,194 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:13] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:15,362 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:15] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:03:16,278 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:16] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:03:19,813 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:03:19,815 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:19] "POST /analyze HTTP/1.1" 200 -
+2026-03-25 00:03:23,031 - ERROR - System crash simulated
+2026-03-25 00:03:23,031 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:23] "POST /simulate HTTP/1.1" 200 -
+2026-03-25 00:03:23,042 - INFO - Logs requested from dashboard
+2026-03-25 00:03:23,043 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:23] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:25,642 - INFO - Logs requested from dashboard
+2026-03-25 00:03:25,643 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:25] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:26,348 - INFO - Logs requested from dashboard
+2026-03-25 00:03:26,349 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:26] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:27,076 - INFO - Logs requested from dashboard
+2026-03-25 00:03:27,077 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:27] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:30,402 - INFO - Auto-fix triggered
+2026-03-25 00:03:30,402 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:30] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:03:30,411 - INFO - Logs requested from dashboard
+2026-03-25 00:03:30,411 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:30] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:03:33,830 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:33] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:34,010 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:34] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:34,517 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:34] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:34,873 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:34] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:35,085 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:35] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:35,260 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:35] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:03:35,474 - INFO - 127.0.0.1 - - [25/Mar/2026 00:03:35] "GET /latest-analysis HTTP/1.1" 200 -
+2026-03-25 00:04:44,225 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-25 00:04:44,551 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:04:48,331 - WARNING -  * Debugger is active!
+2026-03-25 00:04:48,346 - INFO -  * Debugger PIN: 126-373-009
+2026-03-25 00:05:18,570 - INFO - Homepage accessed
+2026-03-25 00:05:18,583 - INFO - 127.0.0.1 - - [25/Mar/2026 00:05:18] "GET / HTTP/1.1" 200 -
+2026-03-25 00:05:20,230 - INFO - Homepage accessed
+2026-03-25 00:05:20,233 - INFO - 127.0.0.1 - - [25/Mar/2026 00:05:20] "GET / HTTP/1.1" 200 -
+2026-03-25 00:05:31,513 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:05:31,514 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:05:31,515 - INFO - 127.0.0.1 - - [25/Mar/2026 00:05:31] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:06:10,078 - INFO - Logs requested from dashboard
+2026-03-25 00:06:10,079 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:10] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:06:14,744 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:14] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:17,444 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:17] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:20,995 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:20] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:06:22,250 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:22] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:06:24,335 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:06:24,336 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:24] "POST /analyze HTTP/1.1" 200 -
+2026-03-25 00:06:26,562 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:26] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:27,636 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:27] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:27,837 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:27] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:28,036 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:28] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:28,226 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:28] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:28,433 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:28] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:28,650 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:28] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:06:29,082 - INFO - 127.0.0.1 - - [25/Mar/2026 00:06:29] "[33mPOST /fix HTTP/1.1[0m" 404 -
+2026-03-25 00:08:29,967 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-25 00:08:30,365 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:08:34,155 - WARNING -  * Debugger is active!
+2026-03-25 00:08:34,164 - INFO -  * Debugger PIN: 126-373-009
+2026-03-25 00:08:35,220 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-25 00:08:35,460 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:09:36,722 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2026-03-25 00:09:36,724 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-25 00:09:36,791 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:09:42,226 - WARNING -  * Debugger is active!
+2026-03-25 00:09:42,237 - INFO -  * Debugger PIN: 126-373-009
+2026-03-25 00:09:42,275 - INFO - Homepage accessed
+2026-03-25 00:09:42,284 - INFO - 127.0.0.1 - - [25/Mar/2026 00:09:42] "GET / HTTP/1.1" 200 -
+2026-03-25 00:09:46,953 - INFO - Logs requested from dashboard
+2026-03-25 00:09:46,962 - INFO - 127.0.0.1 - - [25/Mar/2026 00:09:46] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:09:53,582 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:09:53,585 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:09:53,587 - INFO - 127.0.0.1 - - [25/Mar/2026 00:09:53] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:10:08,855 - INFO - Logs requested from dashboard
+2026-03-25 00:10:08,857 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:08] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:10:13,690 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:13] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:10:14,491 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:14] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:10:14,910 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:14] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:10:15,323 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:15] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:10:17,875 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:10:17,877 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:17] "POST /analyze HTTP/1.1" 200 -
+2026-03-25 00:10:20,577 - INFO - Auto-fix triggered
+2026-03-25 00:10:20,612 - INFO - Dummy app recovery triggered successfully
+2026-03-25 00:10:20,613 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:20] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:10:20,626 - INFO - Logs requested from dashboard
+2026-03-25 00:10:20,627 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:20] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:10:22,851 - INFO - Auto-fix triggered
+2026-03-25 00:10:22,864 - INFO - Dummy app recovery triggered successfully
+2026-03-25 00:10:22,865 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:22] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:10:22,876 - INFO - Logs requested from dashboard
+2026-03-25 00:10:22,877 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:22] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:10:23,865 - INFO - Auto-fix triggered
+2026-03-25 00:10:23,877 - INFO - Dummy app recovery triggered successfully
+2026-03-25 00:10:23,878 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:23] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:10:23,889 - INFO - Logs requested from dashboard
+2026-03-25 00:10:23,889 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:23] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:10:24,743 - INFO - Auto-fix triggered
+2026-03-25 00:10:24,767 - INFO - Dummy app recovery triggered successfully
+2026-03-25 00:10:24,768 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:24] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:10:24,778 - INFO - Logs requested from dashboard
+2026-03-25 00:10:24,779 - INFO - 127.0.0.1 - - [25/Mar/2026 00:10:24] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:17:57,253 - INFO -  * Detected change in 'C:\\Users\\ACER\\OneDrive\\Documents\\Hackathon\\AutoOps-AI\\app.py', reloading
+2026-03-25 00:17:57,608 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-25 00:18:02,446 - WARNING -  * Debugger is active!
+2026-03-25 00:18:02,476 - INFO -  * Debugger PIN: 126-373-009
+2026-03-25 00:35:21,470 - INFO - Homepage accessed
+2026-03-25 00:35:21,505 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:21] "GET / HTTP/1.1" 200 -
+2026-03-25 00:35:23,568 - INFO - Logs requested from dashboard
+2026-03-25 00:35:23,571 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:23] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:35:25,561 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:25] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:35:27,201 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:27] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:35:32,857 - INFO - External logs ingested: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:35:32,860 - INFO - Analyzing logs: ['ERROR: Application crashed in /crash endpoint', 'ERROR: ZeroDivisionError occurred', 'CRITICAL: Service unavailable']
+2026-03-25 00:35:32,867 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:32] "POST /ingest-logs HTTP/1.1" 200 -
+2026-03-25 00:35:43,288 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:43] "GET /latest-logs HTTP/1.1" 200 -
+2026-03-25 00:35:48,510 - ERROR - System crash simulated
+2026-03-25 00:35:48,511 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:48] "POST /simulate HTTP/1.1" 200 -
+2026-03-25 00:35:48,524 - INFO - Logs requested from dashboard
+2026-03-25 00:35:48,525 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:48] "GET /logs HTTP/1.1" 200 -
+2026-03-25 00:35:52,519 - INFO - Analyzing logs: ['ERROR: Service crashed', 'ERROR: Database connection timeout', 'WARNING: Memory leak detected']
+2026-03-25 00:35:52,520 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:52] "POST /analyze HTTP/1.1" 200 -
+2026-03-25 00:35:59,757 - INFO - Auto-fix triggered
+2026-03-25 00:35:59,790 - INFO - Dummy app recovery triggered successfully
+2026-03-25 00:35:59,791 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:59] "POST /fix HTTP/1.1" 200 -
+2026-03-25 00:35:59,801 - INFO - Logs requested from dashboard
+2026-03-25 00:35:59,801 - INFO - 127.0.0.1 - - [25/Mar/2026 00:35:59] "GET /logs HTTP/1.1" 200 -
